@@ -52,3 +52,13 @@ footer{font-size:12px;border-top:1px solid var(--line);color:#94a9bf;padding-top
 .shortcuts{margin:0;font-size:13px;width:100%}.shortcuts>div{display:flex;gap:10px;justify-content:space-between;margin:9px 0}.shortcuts dt{flex:none}.shortcuts dd{margin:0;color:var(--muted);text-align:right}
 kbd{font:12px system-ui,sans-serif;background:#1f3042;border:1px solid #44566b;border-radius:4px;padding:2px 4px;color:#e3edf8}
 @media(max-width:1000px){.recorder-features{grid-template-columns:1fr}.recorder-teaser ul{display:block}.shortcuts{max-width:400px}}
+
+/* Karty konstrukcji korzystają z tego samego języka wizualnego co katalog aplikacji. */
+.project-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.project-card>.cta{margin-top:auto}.project-card ul{margin-bottom:24px}
+.project-heading{display:flex;align-items:center;gap:15px;margin-bottom:20px}.project-heading .tag{margin:0}
+.project-mark{display:grid;place-items:center;min-width:66px;min-height:48px;padding:8px;border:1px solid #476078;border-radius:8px;color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.08em;background:#0a1422}
+.featured-project{border-color:#a15b2e;background:linear-gradient(135deg,#24201e,#11263a)}.featured-project .project-mark{color:#ffb579;border-color:#a15b2e}
+.card .project-note{font-size:12px;line-height:1.55;color:#b8c5d3;padding:10px 0;border-top:1px solid #304053}
+@media(min-width:1001px){header nav{gap:17px}header{gap:18px}}
+@media(max-width:700px){.project-cards{grid-template-columns:1fr}}
